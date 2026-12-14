@@ -33,3 +33,15 @@ reason = "Transitive dependency in vendored checkout via @actions/tool-cache. se
 [[IgnoredVulns]]
 id = "GHSA-w5hq-g745-h8pq"
 reason = "uuid in vendored checkout (v3.3.3) is a frozen third-party dependency not maintained by this action."
+
+[[IgnoredVulns]]
+id = "GHSA-c6wh-w8c3-cv3g"
+reason = "Dev-only dependency (glob 7.x via jest/rimraf test tooling). Fix exists only in glob 14.x, a breaking major requiring a toolchain upgrade; not in the production bundle."
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+reason = "Dev-only dependency (minimatch 9.x via @typescript-eslint/typescript-estree in vendored checkout lint tooling). Fix exists only in minimatch 11.x, a breaking major; not in the production bundle."
+
+[[IgnoredVulns]]
+id = "GHSA-g3hv-75wg-m249"
+reason = "Dev-only dependency (minimatch 9.x via @typescript-eslint/typescript-estree in vendored checkout lint tooling). Fix exists only in minimatch 11.x, a breaking major; not in the production bundle."
